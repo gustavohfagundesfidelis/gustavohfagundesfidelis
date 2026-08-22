@@ -1,4 +1,4 @@
 ## Hi there, I am Gustavo 👋
-Estudante de Informática e desenvolvedor em formação, interessado em desenvolvimento de software, aplicações web e tecnologia.
+Computer Science student and aspiring developer interested in software development, web applications, and technology.
 
-Atualmente estou aprimorando minhas habilidades em programação, desenvolvimento web e construção de projetos práticos.
+I am currently honing my skills in programming and web development while building practical projects.
