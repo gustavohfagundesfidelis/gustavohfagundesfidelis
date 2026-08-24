@@ -1,4 +1,4 @@
-# Olá, eu sou Gustavo
+# Olá, eu sou Gustavo Fidelis 💻
 
 ## Sobre mim
 
